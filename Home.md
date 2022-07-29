@@ -2,11 +2,12 @@ Welcome to the jalapeno wiki!
 
 # Todo
 - Create architecture pics
-- Adopt an API GW pattern
 - De-jankfiy k8s
     - Remove persistent volumes
     - Adopt operators (at least for Arango)
     - Hooks for GKE/EKS/etc.
+- Create Helm chart to simplify deployment across environments
+- Adopt an API GW pattern
 - Lightweight dev mode
     - single node microk8s
     - optional packages (TIK)

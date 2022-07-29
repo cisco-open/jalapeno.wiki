@@ -11,6 +11,10 @@ Welcome to the jalapeno wiki!
     - single node microk8s
     - optional packages (TIK)
 - Template for new services
+    - Define workflow for testing and deploying a Jalapeno service
+    - Define workflow for adopting a Jalapeno service
+        - Spinup
+        - Point at topology (with proper configs, etc.)
 - Connect to eBPF/Cilium
 - TE Tunnel topology
 - GUI for visualization

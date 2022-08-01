@@ -6,6 +6,7 @@ Welcome to the jalapeno wiki!
     - Remove persistent volumes
     - Adopt operators (at least for Arango)
     - Hooks for GKE/EKS/etc.
+- Build a toy app that assigns costs to links and presents "cheapest path" API
 - Create Helm chart to simplify deployment across environments
 - Adopt an API GW pattern
 - Lightweight dev mode

@@ -1,7 +1,7 @@
 Welcome to the jalapeno wiki!
 
 # Todo
-- Create architecture pics
+- ~~Create architecture pics~~
 - De-jankfiy k8s
     - Remove persistent volumes
     - Adopt operators (at least for Arango)

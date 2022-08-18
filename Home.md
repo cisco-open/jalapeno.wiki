@@ -10,8 +10,8 @@ Welcome to the jalapeno wiki!
 - Create Helm chart to simplify deployment across environments
 - Adopt an API GW pattern
 - Lightweight dev mode
-    - single node microk8s
-    - optional packages (TIK)
+    - ~~Arango + Influx + Grafana + Topology-AIO~~
+    - Template/framework for bouncing between minimal and non-minimal mode (involve Kafka or don't)
 - Template for new services
     - Define workflow for testing and deploying a Jalapeno service
     - Define workflow for adopting a Jalapeno service

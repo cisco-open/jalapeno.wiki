@@ -2,6 +2,9 @@ Welcome to the jalapeno wiki!
 
 # Todo
 - ~~Create architecture pics~~
+- Sanity tests
+    - Does a cluster come up with all the pods started as expected?
+    - Are we able to populate Arango/Influx from a basic topology?
 - De-jankfiy k8s
     - Remove persistent volumes
     - Adopt operators (at least for Arango)

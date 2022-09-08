@@ -14,7 +14,7 @@ Welcome to the jalapeno wiki!
 - [ ] Adopt an API GW pattern
 - [ ] Lightweight dev mode
     - [X] Arango + Influx + Grafana + Topology-AIO
-    - [ ]Template/framework for bouncing between minimal and non-minimal mode (involve Kafka or don't)
+    - [ ] Template/framework for bouncing between minimal and non-minimal mode (involve Kafka or don't)
 - [ ] Template for new services
     - [ ] Define workflow for testing and deploying a Jalapeno service
     - [ ] Define workflow for adopting a Jalapeno service

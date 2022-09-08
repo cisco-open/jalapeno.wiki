@@ -3,12 +3,12 @@ Welcome to the jalapeno wiki!
 # Todo
 - [X] Create architecture pics
 - [ ] Sanity tests
-    [ ] Does a cluster come up with all the pods started as expected?
-    [ ] Are we able to populate Arango/Influx from a basic topology?
+    - [ ] Does a cluster come up with all the pods started as expected?
+    - [ ] Are we able to populate Arango/Influx from a basic topology?
 - [ ] De-jankfiy k8s
-    [ ] Remove persistent volumes
-    [ ] Adopt operators (at least for Arango)
-    [ ] Hooks for GKE/EKS/etc.
+    - [ ] Remove persistent volumes
+    - [ ] Adopt operators (at least for Arango)
+    - [ ] Hooks for GKE/EKS/etc.
 - [ ] Build a toy app that assigns costs to links and presents "cheapest path" API
 - [ ] Create Helm chart to simplify deployment across environments
 - [ ] Adopt an API GW pattern
